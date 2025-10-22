@@ -1,0 +1,52 @@
+Test Case Description for Demo Blaze Automation
+
+Website: https://www.demoblaze.com/
+Browser: Chrome
+Automation Tool: Robot Framework + SeleniumLibrary
+
+Test Cases to Automate:
+
+1. Sign Up Test
+   Steps:
+   1. Open the Demo Blaze website.
+   2. Click on the "Sign Up" button.
+   3. Wait for the Sign Up modal to appear.
+   4. Enter username: LarionovaAnastassiya2003
+   5. Enter password: Nastya003
+   6. Click on the "Sign up" button.
+   7. Handle any alert that appears (e.g., user already exists) by accepting it.
+   8. Close the Sign Up modal if it remains open.
+
+2. Login Test
+   Steps:
+   1. Open the Demo Blaze website (or continue if already opened).
+   2. Click on the "Log In" button.
+   3. Wait for the Login modal to appear.
+   4. Enter username: LarionovaAnastassiya2003
+   5. Enter password: Nastya003
+   6. Click on the "Log in" button.
+   7. Handle any alert if login fails by accepting it.
+   8. Close the Login modal if it remains open.
+   9. Verify that the text "Welcome LarionovaAnastassiya2003" appears on the page.
+
+3. Logout Test
+   Steps:
+   1. Click on the "Log Out" button.
+   2. Verify that the "Log In" button is visible again to confirm successful logout.
+
+4. Login Again Test
+   Steps:
+   1. Repeat the Login Test steps to verify login works after logout.
+
+5. Buy Product Test
+   Steps:
+   1. Navigate to the product page for "Samsung galaxy s6".
+   2. Click on the "Add to cart" button.
+   3. Handle any alert that confirms the product was added.
+   4. Navigate to the "Cart" page.
+   5. Verify that "Samsung galaxy s6" appears in the cart.
+
+Notes:
+- Waits are included to ensure elements are clickable and visible.
+- Alerts are handled to prevent test failures from pop-ups.
+- Suite Setup opens the browser, and Suite Teardown closes it after all tests.
